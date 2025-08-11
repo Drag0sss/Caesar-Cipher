@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Caesar-Cipher/static/css/main.e6c13ad2.css",
+    "main.js": "/Caesar-Cipher/static/js/main.46b5cc9d.js",
+    "static/js/453.bcdc4d7a.chunk.js": "/Caesar-Cipher/static/js/453.bcdc4d7a.chunk.js",
+    "index.html": "/Caesar-Cipher/index.html",
+    "main.e6c13ad2.css.map": "/Caesar-Cipher/static/css/main.e6c13ad2.css.map",
+    "main.46b5cc9d.js.map": "/Caesar-Cipher/static/js/main.46b5cc9d.js.map",
+    "453.bcdc4d7a.chunk.js.map": "/Caesar-Cipher/static/js/453.bcdc4d7a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.46b5cc9d.js"
+  ]
+}
